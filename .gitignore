@@ -1,0 +1,13 @@
+# 忽略虚拟环境
+.venv/
+venv/
+ENV/
+
+# 忽略 Python 缓存文件
+__pycache__/
+*.pyc
+
+# 忽略大体积的日志和临时文件
+tensorboard_logs/
+*.zip
+.DS_Store
